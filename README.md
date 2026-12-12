@@ -53,15 +53,7 @@
 | [pyspark-retail-assignment](https://github.com/abhishekvaishnav282/pyspark-retail-assignment) | PySpark transformations on retail datasets | PySpark · Jupyter |
 | [Data_Engineering](https://github.com/abhishekvaishnav282/Data_Engineering) | Ongoing data engineering practice and notebooks | Python · PySpark · SQL |
 
----
 
-### 📊 GitHub Stats
-
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=abhishekvaishnav282&show_icons=true&hide_border=true&count_private=true" alt="GitHub stats"/>
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhishekvaishnav282&layout=compact&hide_border=true" alt="Top languages"/>
-</p>
-
----
+--
 
 <p align="center"><i>Open to Data Engineer / Azure Data Engineer roles — feel free to reach out!</i></p>
