@@ -69,31 +69,6 @@ flowchart LR
 
 ---
 
-### 🚀 Featured Projects
-
-| Project | What it does | Stack |
-|---|---|---|
-| [azure-databricks-retail-pipeline](https://github.com/abhishekvaishnav282/azure-databricks-retail-pipeline) | Bronze, silver and gold notebooks for a retail data pipeline | Databricks · PySpark · Delta Lake |
-| [Retail Payments Analytics Lakehouse](https://github.com/abhishekvaishnav282/Q3-Projects-Edukron) | Lakehouse for tender performance, refunds and payment-failure analysis, with SCDs and reconciliation | ADF · ADLS Gen2 · Databricks · Synapse |
-| [Retail Settlement Reconciliation](https://github.com/abhishekvaishnav282/Q3-Projects-Edukron) | Matches payments with acquirer settlements, chargebacks and deposits; handles late and duplicate records | Databricks · Delta Lake · Azure Monitor |
-| [pyspark-retail-assignment](https://github.com/abhishekvaishnav282/pyspark-retail-assignment) | PySpark transformations on retail datasets | PySpark · Jupyter |
-| [Data_Engineering](https://github.com/abhishekvaishnav282/Data_Engineering) | Ongoing data engineering practice and notebooks | Python · PySpark · SQL |
-
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=abhishekvaishnav282&show_icons=true&hide_border=true&count_private=true&title_color=0078D4&icon_color=0078D4" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhishekvaishnav282&layout=compact&hide_border=true&title_color=0078D4" alt="Top languages"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=abhishekvaishnav282&hide_border=true&ring=0078D4&fire=00ADD4&currStreakLabel=0078D4" alt="GitHub streak"/>
-</p>
-
----
-
 <p align="center"><b>Open to Data Engineer / Azure Data Engineer roles — feel free to reach out!</b></p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ADD4,100:0078D4&height=110&section=footer" width="100%" alt="footer"/>
