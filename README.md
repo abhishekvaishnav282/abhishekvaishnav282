@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Abhishek L 👋</h1>
-<h3 align="center">Data Engineer · PySpark · Databricks · Lakehouse</h3>
+<h3 align="center">Data Engineer | Azure Data Engineer | PySpark Developer | Microsoft Fabric Data Engineer | ETL Developer</h3>
 
 <p align="center">
   <a href="https://linkedin.com/in/abhishek-l-58a026441"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
@@ -42,18 +42,5 @@
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
 
 ---
-
-### 🚀 Featured Projects
-
-| Project | What it does | Stack |
-|---|---|---|
-| [azure-databricks-retail-pipeline](https://github.com/abhishekvaishnav282/azure-databricks-retail-pipeline) | Bronze, silver and gold notebooks for a retail data pipeline | Databricks · PySpark · Delta Lake |
-| [Retail Payments Analytics Lakehouse](https://github.com/abhishekvaishnav282/Q3-Projects-Edukron) | Lakehouse for tender performance, refunds and payment-failure analysis, with SCDs and reconciliation | ADF · ADLS Gen2 · Databricks · Synapse |
-| [Retail Settlement Reconciliation](https://github.com/abhishekvaishnav282/Q3-Projects-Edukron) | Matches payments with acquirer settlements, chargebacks and deposits; handles late and duplicate records | Databricks · Delta Lake · Azure Monitor |
-| [pyspark-retail-assignment](https://github.com/abhishekvaishnav282/pyspark-retail-assignment) | PySpark transformations on retail datasets | PySpark · Jupyter |
-| [Data_Engineering](https://github.com/abhishekvaishnav282/Data_Engineering) | Ongoing data engineering practice and notebooks | Python · PySpark · SQL |
-
-
---
 
 <p align="center"><i>Open to Data Engineer / Azure Data Engineer roles — feel free to reach out!</i></p>
