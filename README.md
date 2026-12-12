@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Abhishek L 👋</h1>
-<h3 align="center">Azure Data Engineer · PySpark · Databricks · Lakehouse</h3>
+<h3 align="center">Data Engineer · PySpark · Databricks · Lakehouse</h3>
 
 <p align="center">
   <a href="https://linkedin.com/in/abhishek-l-58a026441"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
